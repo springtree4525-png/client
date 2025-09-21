@@ -1,0 +1,8 @@
+
+.course-card-img {
+  transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.course-card-img:hover {
+  transform: scale(1.07) rotateZ(-1deg);
+  box-shadow: 0 8px 24px rgba(0, 174, 239, 0.13);
+}

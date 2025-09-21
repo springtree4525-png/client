@@ -1,0 +1,13 @@
+
+.course-card-hover .card-title {
+  font-size: 1.05rem;
+}
+.course-card-hover .card-text,
+.course-card-hover p,
+.course-card-hover strong {
+  font-size: 0.93rem;
+}
+.course-card-hover .btn {
+  font-size: 0.95rem;
+  padding: 0.45rem 1rem;
+}

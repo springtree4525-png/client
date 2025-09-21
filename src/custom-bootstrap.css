@@ -1,0 +1,26 @@
+
+:root {
+  --bs-primary: #00AEEF;
+}
+
+.btn-primary,
+.bg-primary,
+.text-primary {
+  --bs-btn-bg: #00AEEF;
+  --bs-btn-border-color: #00AEEF;
+  --bs-btn-hover-bg: #008fc1;
+  --bs-btn-hover-border-color: #008fc1;
+  --bs-btn-active-bg: #007fa3;
+  --bs-btn-active-border-color: #007fa3;
+  background-color: #00AEEF !important;
+  border-color: #00AEEF !important;
+  color: #fff !important;
+}
+
+.bg-primary {
+  background-color: #00AEEF !important;
+}
+
+.text-primary {
+  color: #00AEEF !important;
+}
